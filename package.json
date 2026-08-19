@@ -1,0 +1,8 @@
+{
+  "name": "ace-high",
+  "private": true,
+  "scripts": {
+    "dev": "start /b npm --prefix server run dev & npm --prefix client run dev",
+    "start": "start /b npm --prefix server run start & npm --prefix client run dev"
+  }
+}
